@@ -49,8 +49,58 @@ const park_list = [
     region: "south",
     lat: 1.3070,
     long: 103.8660
+  },
+    {
+    name: "Singapore Botanic Gardens",
+    area: "Tanglin",
+    region: "central",
+    lat: 1.3138,
+    long: 103.8159
+  },
+  {
+    name: "MacRitchie Reservoir Park",
+    area: "Bishan",
+    region: "central",
+    lat: 1.3420,
+    long: 103.8330
+  },
+  {
+    name: "Bukit Timah Nature Reserve",
+    area: "Bukit Timah",
+    region: "west",
+    lat: 1.3545,
+    long: 103.7765
+  },
+  {
+    name: "Labrador Nature Reserve",
+    area: "Queenstown",
+    region: "south",
+    lat: 1.2660,
+    long: 103.8020
+  },
+  {
+    name: "HortPark",
+    area: "Queenstown",
+    region: "south",
+    lat: 1.2780,
+    long: 103.7960
+  },
+  {
+    name: "Fort Canning Park",
+    area: "City",
+    region: "central",
+    lat: 1.2950,
+    long: 103.8465
+  },
+  {
+    name: "West Coast Park",
+    area: "Clementi",
+    region: "west",
+    lat: 1.2913,
+    long: 103.7665
   }
 ];
+
 
 const base_url = "https://api-open.data.gov.sg/v2/real-time/api";
 
@@ -243,7 +293,7 @@ function get_icon(forecast){
     if (text.includes("cloudy")) return "☁️";
     if (text.includes("fair")) return text.includes("night") ? "🌙" : "☀️";
 
-    return "🌡️"; //anything not matched above
+    return " "; //anything not matched above
 }
 
 //turn a status into a CSS class name (class names can't contain spaces)
